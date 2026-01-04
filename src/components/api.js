@@ -1,0 +1,1 @@
+export const host ='https://backend-f5wi.onrender.com/expense'
